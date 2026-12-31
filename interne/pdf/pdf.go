@@ -11,7 +11,7 @@ import (
 	"bailio/interne/gestion"
 	"bailio/interne/polices"
 
-	"github.com/go-pdf/fpdf"
+	"codeberg.org/go-pdf/fpdf"
 )
 
 const (
